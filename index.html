@@ -13,7 +13,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <title>Trabalhador de frigorífico: entenda seus direitos · Timidati Advogados e Associados</title>
 <meta name="description" content="Trabalha ou já trabalhou em frigorífico? Frio, pausas térmicas, insalubridade, horas extras, acidentes, doenças ocupacionais e verbas rescisórias. Análise inicial do seu caso pelo WhatsApp, com sigilo e atendimento 100% online.">
 <meta name="theme-color" content="#0F2133">
-<link rel="icon" href="assets/favicon.png">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="assets/img/hero.jpg" fetchpriority="high">
@@ -281,14 +283,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   .m-show { display: none; }
   /* ===== Responsivo ===== */
-  @media (min-width: 1081px) and (max-height: 820px) {
-    .hero-text { padding-top: 22px; }
-    .hero-logo img { height: 64px; }
-    .hero-copy { padding: 28px 0; }
-    .hero h1 { font-size: clamp(2.2rem, 3.4vw, 3.1rem); }
-    .hero .lead { font-size: 1.04rem; line-height: 1.62; margin-top: 18px; }
-    .hero-cta { margin-top: 26px; }
-    .hero-facts li { padding: 18px 16px 22px 0; }
+  /* Desktop: hero ocupa exatamente uma tela; tamanhos acompanham a altura da janela */
+  @media (min-width: 1081px) {
+    .hero { height: 100vh; height: 100svh; min-height: 600px; }
+    .hero-text { padding-top: clamp(18px, 3.4vh, 36px); }
+    .hero-logo img { height: clamp(52px, 9vh, 96px); }
+    .hero-copy { padding: clamp(14px, 3vh, 48px) 0; }
+    .hero .eyebrow { margin-bottom: clamp(12px, 2.6vh, 26px); }
+    .hero h1 { font-size: clamp(2.1rem, min(3.8vw, 6.6vh), 3.55rem); }
+    .hero .lead { margin-top: clamp(12px, 2.4vh, 24px); font-size: clamp(.97rem, 1.95vh, 1.2rem); line-height: 1.6; }
+    .hero-cta { margin-top: clamp(16px, 3.6vh, 36px); }
+    .hero .btn { padding-block: clamp(14px, 2vh, 18px); }
+    .hero-facts li { padding: clamp(12px, 2.4vh, 24px) 20px clamp(14px, 3vh, 30px) 0; gap: clamp(6px, 1.2vh, 12px); }
+    .hero-facts li + li { padding-left: 20px; }
+  }
+  @media (min-width: 1081px) and (max-height: 680px) {
+    .hero-facts .ic { display: none; }
+    .hero .lead { line-height: 1.5; }
   }
   @media (max-width: 1080px) {
     .m-hide { display: none; }
