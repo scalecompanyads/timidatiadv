@@ -23,7 +23,7 @@ const FAQ = [
   ['Sentir dores físicas não faz parte do trabalho?', '<strong>Dor constante não deve ser tratada como normal.</strong> Movimentos repetitivos e esforço físico podem ter relação com doenças ocupacionais. Procure atendimento médico, guarde laudos e atestados, e a análise jurídica verifica a relação com o trabalho.'],
   ['Tenho medo de sofrer represálias da empresa.', '<strong>Buscar os próprios direitos é uma garantia de todo trabalhador.</strong> Se houver retaliação, essa conduta também pode ser analisada. Na conversa, você recebe orientação sobre como agir com segurança.'],
   ['Não sei quanto custa contratar um advogado.', 'As condições são explicadas com clareza no primeiro contato, <strong>antes de qualquer contratação</strong>. Assim você decide sabendo exatamente como funciona.'],
-  ['O atendimento jurídico online é confiável?', 'Sim. A conversa, o envio de documentos e o acompanhamento acontecem por canais digitais, com sigilo. A Timidati Advogados e Associados atua <strong>desde 2012</strong>, com sede em Sorriso-MT, onde também atende presencialmente com agendamento.'],
+  ['O atendimento jurídico online é confiável?', 'Sim. A conversa, o envio de documentos e o acompanhamento acontecem por canais digitais, com sigilo. A Timidati Advocacia e Consultoria Jurídica atua <strong>desde 2012</strong>, com sede em Sorriso-MT, onde também atende presencialmente com agendamento.'],
 ];
 
 let page = fs.readFileSync(path.join(dir, 'src.html'), 'utf8');
