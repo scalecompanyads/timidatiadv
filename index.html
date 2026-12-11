@@ -13,7 +13,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <title>Trabalhador de frigorífico: entenda seus direitos · Timidati Advogados e Associados</title>
 <meta name="description" content="Trabalha ou já trabalhou em frigorífico? Frio, pausas térmicas, insalubridade, horas extras, acidentes, doenças ocupacionais e verbas rescisórias. Análise inicial do seu caso pelo WhatsApp, com sigilo e atendimento 100% online.">
 <meta name="theme-color" content="#0F2133">
-<link rel="icon" href="assets/logo-timidati.png">
+<link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="assets/img/hero.jpg" fetchpriority="high">
@@ -22,7 +22,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   :root {
     --blue: #0F2133;                /* único tom de azul */
     --off: #F5F2EC;                 /* off-white */
-    --gold: #BA873B;                /* dourado do logo: uso pontual */
+    --accent: #ED3237;              /* vermelho do logo: uso pontual */
     --ink: var(--blue);
     --muted: rgba(15,33,51,.72);
     --muted-dark: rgba(245,242,236,.72);
@@ -66,7 +66,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     margin-bottom: 26px;
   }
   .eyebrow .m-only { display: none; }
-  .eyebrow::before { content: ""; width: 32px; height: 1px; background: var(--gold); }
+  .eyebrow::before { content: ""; width: 32px; height: 1px; background: var(--accent); }
   .lead { font-size: clamp(1.04rem, 1.3vw, 1.16rem); color: var(--muted); max-width: 58ch; }
 
   /* Superfícies: escura (azul) / clara (off-white), sem gradiente */
@@ -93,14 +93,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     -webkit-tap-highlight-color: transparent;
   }
   .btn .ic { font-size: 20px; }
-  .btn-gold { box-shadow: 0 10px 30px -12px rgba(186,135,59,.55); }
+  .btn-accent { box-shadow: 0 10px 30px -12px rgba(237,50,55,.55); }
   .btn .ic-arrow { font-size: 17px; transition: transform .25s ease; }
   .btn:hover .ic-arrow { transform: translate(2px, -2px); }
-  .btn-gold { background: var(--gold); color: var(--blue); }
-  .btn-gold:hover { background: transparent; color: var(--off); border-color: var(--gold); }
+  .btn-accent { background: var(--accent); color: #fff; }
+  .btn-accent:hover { background: transparent; color: var(--off); border-color: var(--accent); }
   .btn-blue { background: var(--blue); color: var(--off); }
   .btn-blue:hover { background: transparent; color: var(--blue); border-color: var(--blue); }
-  .btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   .cta-note { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--muted); }
   .dark .cta-note { color: var(--muted-dark); }
   .cta-note .ic { font-size: 18px; }
@@ -112,18 +112,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     padding: 36px clamp(36px, 5vw, 96px) 0 max(var(--gutter), calc((100vw - var(--wrap)) / 2 + var(--gutter)));
   }
   .hero-logo { align-self: flex-start; }
-  .hero-logo img { height: clamp(42px, 4vw, 56px); width: auto; }
+  .hero-logo img { height: clamp(70px, 6.4vw, 96px); width: auto; }
   .hero-copy { margin: auto 0; padding: clamp(36px, 6vh, 80px) 0; }
   .hero h1 { max-width: 18ch; font-size: clamp(2.3rem, 3.8vw, 3.55rem); }
   .hero .lead { margin-top: 24px; font-size: clamp(1.06rem, 1.3vw, 1.2rem); line-height: 1.7; color: rgba(245,242,236,.86); max-width: 54ch; }
   .hero-cta { margin-top: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; }
   .hero-phone { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-size: 15px; color: var(--muted-dark); }
   .hero-phone strong { font-weight: 600; }
-  .hero-phone .ic { font-size: 20px; color: var(--gold); }
+  .hero-phone .ic { font-size: 20px; color: var(--accent); }
   .hero-facts { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line-dark); }
   .hero-facts li { display: flex; flex-direction: column; gap: 12px; padding: 24px 20px 30px 0; font-size: 14.5px; line-height: 1.4; color: rgba(245,242,236,.86); }
   .hero-facts li + li { padding-left: 20px; border-left: 1px solid var(--line-dark); }
-  .hero-facts .ic { font-size: 24px; color: var(--gold); }
+  .hero-facts .ic { font-size: 24px; color: var(--accent); }
   .hero-media { position: relative; margin: 14px 14px 14px 0; border-radius: 8px; overflow: hidden; }
   .hero-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 48% 35%; }
   .hero-media::after { content: ""; position: absolute; inset: 0; background: rgba(15,33,51,.16); }
@@ -132,7 +132,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     display: flex; gap: 16px; align-items: flex-start; padding: 20px 22px; border-radius: 6px;
     background: var(--blue); color: var(--muted-dark); font-size: 14.5px; line-height: 1.5;
   }
-  .hero-badge .ic { font-size: 26px; color: var(--gold); margin-top: 1px; }
+  .hero-badge .ic { font-size: 26px; color: var(--accent); margin-top: 1px; }
   .hero-badge strong { display: block; font-size: 15.5px; margin-bottom: 2px; }
 
   /* ===== 2. Situações (clara, bento de cards com foto) ===== */
@@ -164,7 +164,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .signs-side .btn { margin-top: 40px; }
   .signs-list { counter-reset: s; border-top: 1px solid var(--line-dark); }
   .signs-list li { color: rgba(245,242,236,.82); counter-increment: s; display: grid; grid-template-columns: 64px 1fr; gap: 20px; padding: 28px 0; border-bottom: 1px solid var(--line-dark); font-size: clamp(1.05rem, 1.3vw, 1.18rem); line-height: 1.5; }
-  .signs-list li::before { content: counter(s, decimal-leading-zero); font-family: var(--sans); font-weight: 300; font-size: 1.3rem; letter-spacing: .02em; font-variant-numeric: lining-nums tabular-nums; color: var(--gold); line-height: 1.2; }
+  .signs-list li::before { content: counter(s, decimal-leading-zero); font-family: var(--sans); font-weight: 300; font-size: 1.3rem; letter-spacing: .02em; font-variant-numeric: lining-nums tabular-nums; color: var(--accent); line-height: 1.2; }
   .signs-note { margin-top: 28px; font-size: 14.5px; color: var(--muted-dark); max-width: 60ch; }
 
   /* ===== 4. Análise (clara, foto + grade de critérios) ===== */
@@ -190,7 +190,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .how-head h2 { max-width: 16ch; }
   .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 36px; }
   .step { position: relative; padding-top: 40px; border-top: 1px solid rgba(245,242,236,.3); }
-  .step::before { content: ""; position: absolute; top: -4px; left: 0; width: 7px; height: 7px; background: var(--gold); transform: rotate(45deg); }
+  .step::before { content: ""; position: absolute; top: -4px; left: 0; width: 7px; height: 7px; background: var(--accent); transform: rotate(45deg); }
   .step-num { display: block; font-family: var(--sans); font-weight: 200; font-variant-numeric: lining-nums tabular-nums; font-size: clamp(2.8rem, 4vw, 3.6rem); line-height: 1; color: rgba(245,242,236,.35); }
   .step h3 { margin-top: 26px; }
   .step p { margin-top: 12px; font-size: 15.5px; color: var(--muted-dark); }
@@ -214,7 +214,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .why-card { --ov: .7; position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 36px; min-height: 520px; border-radius: 8px; }
   .why-card .bg { position: absolute; inset: 0; z-index: -2; background: var(--bg) center / cover no-repeat; }
   .why-card .bg::after { content: ""; position: absolute; inset: 0; background: rgba(15,33,51,var(--ov)); }
-  .why-card img.mark { width: 190px; height: auto; margin-bottom: auto; }
+  .why-card img.mark { width: 150px; height: auto; margin-bottom: auto; }
   .why-card dl { margin: 40px 0 0; border-top: 1px solid var(--line-dark); }
   .why-card dl div { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line-dark); font-size: 15px; }
   .why-card dt { color: var(--muted-dark); }
@@ -222,7 +222,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .why-head h2 { max-width: 20ch; }
   .why-grid { margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 32px; }
   .why-item { padding: 28px 0 32px; border-top: 1px solid var(--line-dark); }
-  .why-item .ic { font-size: 30px; color: var(--gold); }
+  .why-item .ic { font-size: 30px; color: var(--accent); }
   .why-item h3 { margin-top: 20px; font-size: clamp(1.2rem, 1.4vw, 1.32rem); }
   .why-item p { margin-top: 8px; font-size: 15px; color: var(--muted-dark); }
 
@@ -256,13 +256,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .contact-list { border-top: 1px solid var(--line-dark); }
   .contact-list li { border-bottom: 1px solid var(--line-dark); }
   .contact-list a, .contact-list span.row { display: flex; align-items: center; gap: 16px; padding: 20px 0; text-decoration: none; font-size: 16px; }
-  .contact-list .ic { font-size: 24px; color: var(--gold); }
+  .contact-list .ic { font-size: 24px; color: var(--accent); }
   .contact-list small { display: block; font-size: 13.5px; color: var(--muted-dark); }
 
   /* ===== Rodapé (claro) ===== */
   .footer { padding: 72px 0 40px; }
   .footer-top { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px; align-items: start; padding-bottom: 48px; border-bottom: 1px solid var(--line); }
-  .footer-top img { width: 220px; height: auto; }
+  .footer-top img { width: 150px; height: auto; }
   .footer-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
   .footer h4 { margin: 0 0 14px; font-size: 13.5px; font-weight: 600; color: var(--muted); }
   .footer-cols a, .footer-cols p { display: block; font-size: 15px; text-decoration: none; line-height: 1.8; }
@@ -282,7 +282,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .m-show { display: none; }
   /* ===== Responsivo ===== */
   @media (min-width: 1081px) and (max-height: 820px) {
-    .hero-text { padding-top: 26px; }
+    .hero-text { padding-top: 22px; }
+    .hero-logo img { height: 64px; }
     .hero-copy { padding: 28px 0; }
     .hero h1 { font-size: clamp(2.2rem, 3.4vw, 3.1rem); }
     .hero .lead { font-size: 1.04rem; line-height: 1.62; margin-top: 18px; }
@@ -319,8 +320,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .hero-media { height: var(--ph); }
     .hero-media::after { background: rgba(15,33,51,.5); }
     .hero-text { padding-top: 0; }
-    .hero-logo { position: absolute; top: calc(18px + 22px - var(--ph)); left: var(--gutter); }
-    .hero-logo img { height: 36px; }
+    .hero-logo { position: absolute; top: calc(16px + 22px - var(--ph)); left: var(--gutter); }
+    .hero-logo img { height: 52px; }
     .hero-copy { padding: 26px 0 30px; }
     .hero .eyebrow { display: none; }
     .hero h1 { font-size: clamp(1.85rem, 8vw, 2.3rem); line-height: 1.08; }
@@ -388,13 +389,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <!-- 1. Hero · escura -->
   <section class="hero dark">
     <div class="hero-text">
-      <a class="hero-logo" href="#topo" aria-label="Timidati Advogados e Associados"><img src="assets/logo-timidati.png" alt="Timidati Advogados e Associados" width="1024" height="307"></a>
+      <a class="hero-logo" href="#topo" aria-label="Timidati Advogados e Associados"><img src="assets/logo-timidati-branco.png" alt="Timidati Advogados e Associados" width="860" height="559"></a>
       <div class="hero-copy">
         <span class="eyebrow rv"><span class="d-only">Direito do Trabalho para trabalhadores de frigoríficos</span><span class="m-only">Direito do Trabalho · Frigoríficos</span></span>
         <h1 class="rv" style="--d:.05s">Trabalha ou já trabalhou em frigorífico? Entenda os direitos ligados à sua&nbsp;rotina.</h1>
         <p class="lead rv" style="--d:.1s">A <strong>exposição ao frio</strong>, os <strong>movimentos repetitivos</strong>, as <strong>jornadas excessivas</strong> e a <strong>falta de pausas adequadas</strong> podem envolver direitos trabalhistas específicos. Converse com a nossa equipe e receba uma <strong>análise inicial do seu&nbsp;caso</strong>.</p>
         <div class="hero-cta rv" style="--d:.15s">
-          <a class="btn btn-gold wa-link" data-cta="hero" href="https://wa.me/5565996581616?text=Ol%C3%A1!%20Trabalho%20(ou%20trabalhei)%20em%20frigor%C3%ADfico%20e%20gostaria%20de%20uma%20an%C3%A1lise%20inicial%20do%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Entrar em contato<svg class="ic ic-arrow" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
+          <a class="btn btn-accent wa-link" data-cta="hero" href="https://wa.me/5565996581616?text=Ol%C3%A1!%20Trabalho%20(ou%20trabalhei)%20em%20frigor%C3%ADfico%20e%20gostaria%20de%20uma%20an%C3%A1lise%20inicial%20do%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Entrar em contato<svg class="ic ic-arrow" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
           <a class="hero-phone wa-link" data-cta="hero-telefone" href="https://wa.me/5565996581616?text=Ol%C3%A1!%20Trabalho%20(ou%20trabalhei)%20em%20frigor%C3%ADfico%20e%20gostaria%20de%20uma%20an%C3%A1lise%20inicial%20do%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-phone-call"/></svg><span>WhatsApp <strong>(65) 99658-1616</strong></span></a>
         </div>
       </div>
@@ -460,7 +461,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </article>
         <div class="card cta rv" style="--d:.12s">
           <p>Se você se reconheceu em alguma destas situações, o seu caso merece uma&nbsp;análise.</p>
-          <a class="btn btn-gold wa-link" data-cta="situacoes" href="https://wa.me/5565996581616?text=Ol%C3%A1!%20Trabalho%20(ou%20trabalhei)%20em%20frigor%C3%ADfico%20e%20gostaria%20de%20uma%20an%C3%A1lise%20inicial%20do%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Entrar em contato</a>
+          <a class="btn btn-accent wa-link" data-cta="situacoes" href="https://wa.me/5565996581616?text=Ol%C3%A1!%20Trabalho%20(ou%20trabalhei)%20em%20frigor%C3%ADfico%20e%20gostaria%20de%20uma%20an%C3%A1lise%20inicial%20do%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Entrar em contato</a>
         </div>
       </div>
     </div>
@@ -473,7 +474,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <span class="eyebrow">Sinais de atenção</span>
         <h2>Dor e cansaço não deveriam ser tratados como parte do&nbsp;trabalho</h2>
         <p class="lead">Sem orientação, muitas pessoas continuam em condições inadequadas, veem problemas de saúde se agravarem e <strong>deixam de receber valores que poderiam ser&nbsp;devidos</strong>.</p>
-        <a class="btn btn-gold wa-link m-hide" data-cta="sinais" href="https://wa.me/5565996581616?text=Ol%C3%A1!%20Trabalho%20(ou%20trabalhei)%20em%20frigor%C3%ADfico%20e%20gostaria%20de%20uma%20an%C3%A1lise%20inicial%20do%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Entrar em contato<svg class="ic ic-arrow" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
+        <a class="btn btn-accent wa-link m-hide" data-cta="sinais" href="https://wa.me/5565996581616?text=Ol%C3%A1!%20Trabalho%20(ou%20trabalhei)%20em%20frigor%C3%ADfico%20e%20gostaria%20de%20uma%20an%C3%A1lise%20inicial%20do%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Entrar em contato<svg class="ic ic-arrow" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
       </div>
       <div>
         <ol class="signs-list">
@@ -485,7 +486,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <li class="rv"><span>Saiu do frigorífico e tem dúvidas se recebeu todas as <strong>verbas&nbsp;rescisórias</strong>.</span></li>
         </ol>
         <p class="signs-note rv">Reconhecer um destes pontos não significa, por si só, que existe irregularidade. É por isso que cada caso passa por uma <strong>análise&nbsp;individual</strong>.</p>
-        <a class="btn btn-gold wa-link m-show" data-cta="sinais-fim" href="https://wa.me/5565996581616?text=Ol%C3%A1!%20Trabalho%20(ou%20trabalhei)%20em%20frigor%C3%ADfico%20e%20gostaria%20de%20uma%20an%C3%A1lise%20inicial%20do%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Entrar em contato<svg class="ic ic-arrow" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
+        <a class="btn btn-accent wa-link m-show" data-cta="sinais-fim" href="https://wa.me/5565996581616?text=Ol%C3%A1!%20Trabalho%20(ou%20trabalhei)%20em%20frigor%C3%ADfico%20e%20gostaria%20de%20uma%20an%C3%A1lise%20inicial%20do%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Entrar em contato<svg class="ic ic-arrow" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
       </div>
     </div>
   </section>
@@ -523,7 +524,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <span class="eyebrow">Como funciona</span>
           <h2>Do primeiro contato à orientação, em quatro&nbsp;etapas</h2>
         </div>
-        <a class="btn btn-gold wa-link rv m-hide" data-cta="como-funciona" href="https://wa.me/5565996581616?text=Ol%C3%A1!%20Trabalho%20(ou%20trabalhei)%20em%20frigor%C3%ADfico%20e%20gostaria%20de%20uma%20an%C3%A1lise%20inicial%20do%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Entrar em contato<svg class="ic ic-arrow" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
+        <a class="btn btn-accent wa-link rv m-hide" data-cta="como-funciona" href="https://wa.me/5565996581616?text=Ol%C3%A1!%20Trabalho%20(ou%20trabalhei)%20em%20frigor%C3%ADfico%20e%20gostaria%20de%20uma%20an%C3%A1lise%20inicial%20do%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Entrar em contato<svg class="ic ic-arrow" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
       </div>
       <ol class="steps">
         <li class="step rv"><span class="step-num">01</span><h3>Você entra em contato</h3><p>Pelo WhatsApp, no horário que for melhor para você, sem sair de casa.</p></li>
@@ -531,7 +532,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <li class="step rv" style="--d:.12s"><span class="step-num">03</span><h3>Recebe uma análise inicial</h3><p>A equipe avalia as informações para identificar possíveis irregularidades.</p></li>
         <li class="step rv" style="--d:.18s"><span class="step-num">04</span><h3>Entende os seus caminhos</h3><p>Você recebe orientação sobre os seus direitos e as medidas jurídicas aplicáveis ao caso.</p></li>
       </ol>
-      <a class="btn btn-gold wa-link m-show" data-cta="como-funciona-fim" href="https://wa.me/5565996581616?text=Ol%C3%A1!%20Trabalho%20(ou%20trabalhei)%20em%20frigor%C3%ADfico%20e%20gostaria%20de%20uma%20an%C3%A1lise%20inicial%20do%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Entrar em contato<svg class="ic ic-arrow" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
+      <a class="btn btn-accent wa-link m-show" data-cta="como-funciona-fim" href="https://wa.me/5565996581616?text=Ol%C3%A1!%20Trabalho%20(ou%20trabalhei)%20em%20frigor%C3%ADfico%20e%20gostaria%20de%20uma%20an%C3%A1lise%20inicial%20do%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Entrar em contato<svg class="ic ic-arrow" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
     </div>
   </section>
 
@@ -567,7 +568,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div class="wrap">
       <aside class="why-card rv">
         <div class="bg" style="--bg: url('assets/img/linha.jpg')"></div>
-        <img class="mark" src="assets/logo-timidati.png" alt="Timidati Advogados e Associados" width="1024" height="307" loading="lazy">
+        <img class="mark" src="assets/logo-timidati-branco.png" alt="Timidati Advogados e Associados" width="860" height="559" loading="lazy">
         <dl>
           <div><dt>Atuação</dt><dd>Desde&nbsp;2012</dd></div>
           <div><dt>Sede</dt><dd>Sorriso-MT</dd></div>
@@ -652,7 +653,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <h2 class="rv">Entender os seus direitos é o primeiro passo para cuidar&nbsp;deles</h2>
         <p class="lead rv">Conte a sua situação pelo WhatsApp e receba uma <strong>análise inicial</strong>, com sigilo e linguagem&nbsp;clara.</p>
         <div class="hero-cta rv">
-          <a class="btn btn-gold wa-link" data-cta="final" href="https://wa.me/5565996581616?text=Ol%C3%A1!%20Trabalho%20(ou%20trabalhei)%20em%20frigor%C3%ADfico%20e%20gostaria%20de%20uma%20an%C3%A1lise%20inicial%20do%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Entrar em contato<svg class="ic ic-arrow" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
+          <a class="btn btn-accent wa-link" data-cta="final" href="https://wa.me/5565996581616?text=Ol%C3%A1!%20Trabalho%20(ou%20trabalhei)%20em%20frigor%C3%ADfico%20e%20gostaria%20de%20uma%20an%C3%A1lise%20inicial%20do%20meu%20caso." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#ic-whatsapp-logo"/></svg>Entrar em contato<svg class="ic ic-arrow" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
         </div>
       </div>
       <ul class="contact-list rv" style="--d:.1s">
@@ -667,7 +668,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <footer class="footer light">
   <div class="wrap">
     <div class="footer-top">
-      <img src="assets/logo-timidati.png" alt="Timidati Advogados e Associados" width="1024" height="307" loading="lazy">
+      <img src="assets/logo-timidati-azul.png" alt="Timidati Advogados e Associados" width="860" height="559" loading="lazy">
       <div class="footer-cols">
         <div>
           <h4>Atendimento</h4>
